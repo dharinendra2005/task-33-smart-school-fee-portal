@@ -26,6 +26,6 @@ Building this taught me how critical **idempotency and confirmation state machin
 
 *(Note: This is an educational internship project running locally with synthetically generated sample data, a sandbox UPI demo flow, and a mock SMS provider—not deployed to a live school or connected to real banking/UPI networks.)*
 
-GitHub Repository: [Insert GitHub Repository Link Here]
+GitHub Repository: https://github.com/dharinendra2005/task-33-smart-school-fee-portal
 
 #Python #FastAPI #FullStackDevelopment #EdTech #SQLite #SoftwareEngineering #WebDevelopment #UIUX #InternshipProject #DPDPAct #DigitalPayments #CleanCode
